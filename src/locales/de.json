@@ -1,0 +1,717 @@
+{
+	"Header": {
+		"COMMUNITY": "Adore-Community",
+		"DEPARTMENTS": "Abteilungen",
+		"PROFILES": "Profile",
+		"BLOG": "Blog",
+		"LOGIN": "Anmelden",
+		"SIGNUP": "Registrieren",
+		"LOGOUT": "Abmelden",
+		"ENGLISH": "Englisch",
+		"FRENCH": "Französisch",
+		"ARABIC": "Arabisch",
+		"HINDI": "Hindi",
+    "Zulu": "Zulu",
+    "Afrikaans": "Afrikaans",
+    "Swahili": "Suaheli",
+    "Portuguese": "Portugiesisch",
+    "Mandarin": "Mandarin",
+    "Russian": "Russisch",
+    "Spanish": "Spanisch",
+    "Bengali": "Bengalisch",
+    "Japanese": "Japanisch",
+    "Indonesian": "Indonesisch",
+    "German": "Deutsch",
+    "Vietnamese": "Vietnamesisch",
+    "Telugu": "Telugu",
+    "Turkish": "Türkisch",
+    "Marathi": "Marathi",
+    "Sesotho": "Sesotho",
+    "'Nigerian Pidgin": "Nigerianisches Pidgin",
+    "Tamil": "Tamil",
+    "Romanian": "Rumänisch",
+    "Polish": "Polnisch",
+    "Ukrainian": "Ukrainisch",
+    "Italian": "Italienisch",
+    "Korean": "Koreanisch",
+    "Thai": "Thailändisch",
+    "Filipino": "Filipino",
+    "Dutch": "Niederländisch"
+	},
+	"Topbar": {
+		"promoText": "Vom ersten Blick bis für immer."
+	},
+	"HeroSectionCarousel": {
+		"TITLE": "Adore – Vom ersten Blick bis für immer.",
+		"DESCRIPTION": "Entdecke bedeutungsvolle Beziehungen über Identitäten, Lebensphasen und Kulturen hinweg.",
+		"EXPLORE_PROFILES": "Profile entdecken",
+		"JOIN_NOW": "Jetzt beitreten"
+	},
+	"AdorePlus": {
+		"TITLE": "Adore Plus – Tiefergehende Verbindungen freischalten",
+		"DESCRIPTION": "Adore Plus ist für prominente Personen wie öffentliche Persönlichkeiten, Politiker, Unterhaltungsstars, Mitglieder königlicher Familien, private Personen usw.",
+		"PRICING_NOTE[0]": "Jährlich erneuern oder zahle nur",
+		"PRICING_NOTE[1]": "/Tag, um unbegrenzte Möglichkeiten zu erkunden.",
+		"FEATURE_1": "Unbegrenzte Profile",
+		"FEATURE_2": "Priorisierte Chats",
+		"FEATURE_3": "Premium-Filter",
+		"CTA_TEXT": "Adore Plus Zugang erhalten"
+	},
+	"AppDownloadSection": {
+		"TITLE": "Adore – Liebe erleben, jederzeit und überall",
+		"DESCRIPTION": "Verbinde dich, chatte und verliebe dich unterwegs. Lade die Adore-App herunter und nimm deine romantische Reise mit – wohin das Leben dich auch führt.",
+		"DOWNLOAD_BUTTONS": {
+			"APP_MALL": "App Mall",
+			"APP_GALLERY": "AppGallery",
+			"PLAY_STORE": "Play Store",
+			"APP_STORE": "App Store"
+		},
+		"ANDROID_IOS": "Auch verfügbar für Android und iOS. Beginne noch heute deine Reise zu bedeutungsvollen Verbindungen!"
+	},
+	"BlogsSection": {
+		"TITLE": "Unser Blog",
+		"HEADER_TITLE": "Unsere neuesten Blogartikel",
+		"TITLE1": "Liebe jenseits von Etiketten: Wie Adore moderne Beziehungen neu definiert",
+		"DESC1": "Egal, ob du ein Tierfreund bist, zur LGBTQ+-Community gehörst oder einen Neuanfang wagst — hier ist ein Platz für dich.",
+		"TITLE2": "Mehr als nur Matches: Wie Adore hilft, bedeutungsvolle Verbindungen aufzubauen",
+		"DESC2": "Adore ist nicht nur Scrollen – es geht darum, jemanden zu finden, der wirklich zu dir passt.",
+		"TITLE3": "Vom Hallo bis für immer: Wie Adore echte Verbindungen entfacht",
+		"DESC3": "Mit Direktanrufen, Sprachnachrichten, Videoanrufen, sicheren Chats und thematischen Begegnungsräumen hilft Adore, über Profile hinaus Bindungen zu schaffen.",
+		"SHOW_ALL_BUTTON": "Alle Nachrichten anzeigen"
+	},
+	"ExploreGodide": {
+		"ADORE": "Adore",
+		"SERVIVET": "Servivet Shopping",
+		"GODIDE": "Godide",
+		"TITLE": "Wenn Liebe auf Reisen trifft — dann Shopping",
+		"DESCRIPTION": "Adore hilft dir, Liebe zu finden. Godide bringt dich an Orte. Entdeckt gemeinsam, was als Nächstes kommt — eine Plattform für Liebe, eine für Reisende und Shopping-Liebhaber. Entdecke doppelt.",
+		"EXPLORE_GODIDE": "Godide entdecken",
+		"EXPLORE_SERVIVET": "Servivet entdecken"
+	},
+	"ExploreSection": {
+		"TITLE": "Adore – Wo Chemie auf Kompatibilität trifft",
+		"DESCRIPTION": "Adore hilft dir, eine echte Verbindung zu finden — wo der Funke echt ist und die Bindung natürlich wächst.",
+		"EXPLORE_PROFILES_BUTTON": "Profile entdecken",
+		"number1": "5M+",
+		"label1": "Weltweit\nAktive Nutzer",
+		"number2": "60+",
+		"label2": "Länder",
+		"number3": "15+",
+		"label3": "Im\nLiebesfeld",
+		"number4": "24k",
+		"label4": "Online\nSingles",
+		"number5": "10m",
+		"label5": "Paare\nVereint",
+		"number6": "4.3",
+		"label6": "Top‑Bewertet\nÜberall"
+	},
+	"FAQSection": {
+		"TITLE": "Häufig gestellte Fragen",
+		"SUBTITLE": "Alles, was Sie wissen müssen",
+		"question1": "Ist Adore kostenlos oder benötige ich ein Abonnement?",
+		"answer1": "Ja, Sie können allgemeine Seiten von A bis Z durchsuchen, Adore Plus-Zugänge zum Verbinden mit Unterhaltungsprominenten, Politikern, Mitgliedern königlicher Familien, privaten Personen usw. sind ausgeschlossen.",
+		"question2": "Kann ich mich mit LGBTQ+-Personen auf Adore matchen?",
+		"answer2": "Natürlich! Adore ist eine einladende Plattform für alle Personen. Sie können Ihre Präferenzen anpassen, um sich mit LGBTQ+-Personen zu verbinden.",
+		"question3": "Wie sicher sind meine persönlichen Daten?",
+		"answer3": "Der Schutz Ihrer Privatsphäre und Sicherheit hat bei uns höchste Priorität. Wir verwenden starke Verschlüsselung und strenge Sicherheitsmaßnahmen, um Ihre Daten zu schützen.",
+		"question4": "Kann ich mein Konto jederzeit löschen oder pausieren?",
+		"answer4": "Ja, Sie haben die volle Kontrolle über Ihr Konto. Sie können Ihr Konto jederzeit über Ihre Profileinstellungen löschen oder deaktivieren.",
+		"question5": "Wie melde oder blockiere ich jemanden?",
+		"answer5": "Sie können einen Nutzer direkt über dessen Profil oder innerhalb unseres Chat-Interfaces melden oder blockieren.",
+		"Have": "Haben Sie noch Fragen?",
+		"CONTACT_BUTTON": "Kontaktieren Sie uns"
+	},
+	"Footer": {
+		"ABOUT": "Über",
+		"ABOUT_ADORE": "Über Adore",
+		"FAQS": "FAQs",
+		"HOW_ADORE_WORKS": "Wie Adore funktioniert",
+		"ADORE_POLICIES": "Adore-Richtlinien",
+		"PRIVACY_POLICY": "Datenschutzrichtlinie",
+		"TERMS_OF_SERVICE": "Nutzungsbedingungen",
+		"SAFETY_GUIDELINES": "Sicherheitsrichtlinien",
+		"ADORE_CONTACT": "Adore Kontakt",
+		"CONTACT_EMAIL": "help@adore.online",
+		"CONTACT_PHONE": "+27822558463",
+		"SUPPORT_PORTAL": "Support-/Kontaktportal",
+		"ADORE_SOCIAL": "Adore Social",
+		"CONTACT_US": "Kontaktieren Sie uns",
+		"FOOTER_ADDRESS": "Rivonia Rd, Sandown, Sandton 2030, Südafrika",
+		"LOGIN": "Anmelden",
+		"SIGNUP": "Registrieren"
+	},
+	"HelpFormSection": {
+		"TITLE": "Sag uns, wie wir helfen können.",
+		"NAME_LABEL": "Name/n*",
+		"EMAIL_LABEL": "E-Mail (optional)",
+		"PHONE_LABEL": "Telefonnummer*",
+		"MESSAGE_LABEL": "Nachricht*",
+		"SUBMIT_BUTTON": "Senden",
+		"LOADING_BUTTON": "Erstelle...",
+		"CONTACT_MESSAGE": "Haben Sie noch Fragen? Kontaktieren Sie uns direkt!",
+		"FORM_ERROR": "Bitte Name, Telefon und Nachricht ausfüllen."
+	},
+	"JoinSection": {
+		"heading": "Adore – Verbindet Herzen, ein Wischen nach dem anderen",
+		"subheading": "Inklusiv, respektvoll und für jede Art von Liebe – von der ersten Schwärmerei bis zur zweiten Chance.",
+		"feature1_title": "Fühle eine echte Verbindung",
+		"feature1_desc": "Verbinde dich tief mit Menschen, die dein Herz und deine Werte verstehen.",
+		"feature2_title": "Soziale Interaktion",
+		"feature2_desc": "Knüpfe echte Verbindungen durch Chats, gemeinsame Interessen und sinnvolle Gespräche.",
+		"feature3_title": "Finde deinen Match schnell",
+		"feature3_desc": "Finde schnell Matches basierend auf deinen Präferenzen – kein endloses Scrollen.",
+		"feature4_title": "Es ist ein gegenseitiger Funke",
+		"feature4_desc": "Match mit denen, die genauso fühlen wie du – ein gegenseitiger Funke.",
+		"bullet1": "Vielfältige Abteilungen für jede Identität & Absicht",
+		"bullet2": "Verifizierte Profile & intelligentere Matches",
+		"bullet3": "Unbegrenztes Teilen von Video-, Sprach- & Liebesinhalten",
+		"join_now": "Jetzt beitreten"
+	},
+	"LoveStories": {
+		"heading": "Ausgewählte Liebesgeschichten",
+		"subheading": "Echte Paare, echte Verbindungen",
+		"read_more": "Mehr lesen",
+		"name1": "Sarah & Mark",
+		"text1": "Wir hätten das nach der Scheidung nie erwartet, aber Adore Dating wirkte wie ein Zauber und half uns zu heilen und neu anzufangen.",
+		"name2": "Alex & Jamie",
+		"text2": "Wir haben unser Match auf der Adore-Website und -App durch unsere gemeinsame Liebe zu Rettungshunden gefunden. Jetzt sind wir glücklich zu viert!",
+		"name3": "Emma & David",
+		"text3": "Unser 15‑jähriger Altersunterschied schmolz auf Adore dahin, wo wir perfekte Harmonie fanden. Wir sind der Beweis, dass Verständnis kein Alter kennt."
+	},
+	"Perfect": {
+		"heading": "Finde deinen perfekten Match",
+		"subheading": "Entdecke Verbindungen aus allen Lebensbereichen",
+		"cta_button": "Alle Profile entdecken"
+	},
+	"Recent": {
+		"heading": "Kürzlich hinzugefügtes Profil",
+		"subheading": "Lerne die neuesten Gesichter auf Adore kennen. Diese Mitglieder sind gerade beigetreten und könnten dein nächster großer Treffer sein!",
+		"cta_button": "Alle Profile entdecken",
+		"age_label": "Jahre alt"
+	},
+	"Soulmate": {
+		"heading": "Schritte, um deine Seelenverwandte zu finden",
+		"subheading": "Dein Leitfaden zu bedeutungsvollen Verbindungen. Beginne noch heute, deine Seelenverwandte mit Leichtigkeit und Vertrauen zu entdecken.",
+		"title1": "Frei durchstöbern",
+		"subtitle1": "Kein Login erforderlich",
+		"title2": "Mit Mobile-OTP beitreten",
+		"subtitle2": "Schnelle und sichere Verifizierung",
+		"title3": "Profil erstellen",
+		"subtitle3": "Fotos und Details hinzufügen",
+		"title4": "Mit dem Matching beginnen",
+		"subtitle4": "Nachrichten senden und verbinden"
+	},
+	"register": {
+		"login": "Anmelden",
+		"register": "Registrieren",
+		"createAccount": "Neues Konto erstellen",
+		"usernamePlaceholder": "Benutzername",
+		"emailPlaceholder": "E-Mail",
+		"phonePlaceholder": "Telefonnummer mit Ländervorwahl eingeben",
+		"agreeText": "Ich habe die Geschäftsbedingungen gelesen und stimme ihnen zu",
+		"generateOtp": "OTP erzeugen",
+		"creating": "Erstelle...",
+		"phoneTab": "Telefon",
+		"emailTab": "E-Mail",
+		"toast": {
+			"fillFields": "Bitte füllen Sie alle Felder aus und stimmen Sie den Bedingungen zu.",
+			"fillUsername": "Bitte Benutzernamen ausfüllen und den Bedingungen zustimmen.",
+			"otpSentEmail": "OTP erfolgreich gesendet! Bitte prüfen Sie Ihren Posteingang oder Spam-Ordner.",
+			"otpSentPhone": "OTP erfolgreich gesendet! Bitte prüfen Sie Ihr Nachrichtenfeld.",
+			"somethingWrong": "Etwas ist schiefgelaufen.",
+			"failedConnection": "Verbindung zum Server fehlgeschlagen."
+		}
+	},
+	"login": {
+		"login": "Anmelden",
+		"register": "Registrieren",
+		"tabs": {
+			"email": "E-Mail",
+			"phone": "Telefon"
+		},
+		"placeholders": {
+			"email": "Geben Sie Ihre E-Mail ein",
+			"phone": "Geben Sie Ihre Telefonnummer ein"
+		},
+		"toast": {
+			"fillEmail": "Bitte E-Mail ausfüllen",
+			"fillPhone": "Bitte Telefonnummer ausfüllen",
+			"somethingWrong": "Etwas ist schiefgelaufen.",
+			"otpSentEmail": "OTP erfolgreich gesendet! Bitte prüfen Sie Ihren Posteingang oder Spam-Ordner.",
+			"otpSentPhone": "OTP erfolgreich gesendet! Bitte prüfen Sie Ihr Nachrichtenfeld.",
+			"failedConnection": "Verbindung zum Server fehlgeschlagen."
+		},
+		"button": {
+			"generateOtp": "OTP erzeugen",
+			"loading": "Erstelle..."
+		}
+	},
+	"Community": {
+		"title": "Willkommen in der Adore-Community",
+		"subtitle": "Ein sicherer, unterstützender und lebendiger Raum zum Vernetzen, Wachsen und Lieben.",
+		"values_heading": "Unsere Werte",
+		"values_text": "Bei Adore glauben wir daran, bedeutungsvolle Beziehungen auf Vertrauen, Respekt und gemeinsamen Erfahrungen aufzubauen. Unsere Community basiert auf Inklusivität, Positivität und Authentizität. Ob du Liebe, Freundschaft oder Unterstützung suchst, Adore hilft dir, Gleichgesinnte zu finden.",
+		"value_inclusivity_title": "Inklusivität",
+		"value_inclusivity_text": "Wir feiern Vielfalt und stellen sicher, dass jeder, unabhängig vom Hintergrund, willkommen und respektiert ist.",
+		"value_positivity_title": "Positivität",
+		"value_positivity_text": "Eine unterstützende Umgebung, in der sich Mitglieder gegenseitig ermutigen und einen positiven Raum schaffen.",
+		"value_authenticity_title": "Authentizität",
+		"value_authenticity_text": "Sei du selbst. Wir schätzen echte Verbindungen und fördern offene, ehrliche Kommunikation.",
+		"events_heading": "Bevorstehende Veranstaltungen",
+		"events_text": "Nimm an unseren exklusiven Community-Events teil, um neue Leute kennenzulernen, an unterhaltsamen Aktivitäten teilzunehmen und dein Netzwerk zu erweitern. Wir veranstalten virtuelle Meetups, Speed-Dating-Events und andere spannende Aktivitäten.",
+		"event1_title": "Virtuelles Speed Dating",
+		"event1_text": "Treffe und verbinde dich mit Gleichgesinnten in unserem virtuellen Speed-Dating-Event. Die perfekte Chance, jemanden mit ähnlichen Interessen zu finden.",
+		"event1_button": "Jetzt beitreten",
+		"event2_title": "Community-Treffen",
+		"event2_text": "Begleite uns zu einem persönlichen Community-Treffen zum Netzwerken, mit kleinen Erfrischungen und realen Begegnungen.",
+		"event2_button": "Anmelden",
+		"event3_title": "Beziehungs-Workshop",
+		"event3_text": "Ein Workshop, der dir hilft, starke, gesunde Beziehungen aufzubauen. Lerne Kommunikation, Vertrauen und emotionale Intelligenz.",
+		"event3_button": "Jetzt registrieren",
+		"testimonials_heading": "Was unsere Mitglieder sagen",
+		"testimonials_text": "Höre direkt von Mitgliedern unserer Community über ihre Erfahrungen.",
+		"testimonial1": "Adore hat meine Herangehensweise an Dating komplett verändert. Ich habe so viele großartige Menschen getroffen und liebe das Gemeinschaftsgefühl!",
+		"testimonial2": "Die Adore-Community ist einzigartig. Hier kann man wirklich man selbst sein und ich habe viele inspirierende Menschen kennengelernt.",
+		"testimonial3": "Ich hätte nie gedacht, dass ich online so bedeutungsvolle Verbindungen finden würde – aber Adore hat es möglich gemacht. Ich bin dankbar für diese Plattform!",
+		"cta_heading": "Tritt der Adore-Community heute bei",
+		"cta_text": "Bereit, neue Leute zu treffen, dauerhafte Verbindungen zu schaffen und Teil einer inklusiven Community zu werden? Melde dich jetzt an und werde Teil von etwas Besonderem.",
+		"cta_button": "Jetzt beitreten"
+	},
+	"Department": {
+		"exploreTitle": "Nach Abteilung erkunden",
+		"exploreSubtitle": "Finde Matches basierend auf deinem Lebensstil, Glauben und Vorlieben.",
+		"exploreDepartments": "Abteilungen erkunden",
+		"ageRange": "Altersbereich",
+		"department": "Abteilung",
+		"location": "Standort",
+		"intention": "Absicht",
+		"selectDepartment": "Abteilung auswählen",
+		"selectLocation": "Standort auswählen",
+		"selectIntention": "Absicht auswählen",
+		"filter": "Filtern",
+		"reset": "Zurücksetzen",
+		"viewMore": "Mehr anzeigen",
+		"noResults": "Keine Ergebnisse gefunden.",
+		"loadMore": "Mehr Matches laden"
+	},
+	"Blogs": {
+		"heading": "Unser Blog",
+		"subtitle": "Expertenrat, Tipps und Erfolgsgeschichten für deine Dating-Reise.",
+		"readMore": "Mehr lesen",
+		"viewAll": "Alle Blogbeiträge anzeigen",
+		"title1": "5 Tipps, um bedeutungsvolle Verbindungen online aufzubauen",
+		"excerpt1": "In der Welt des Online-Datings kann es herausfordernd sein, echte Verbindungen herzustellen. Hier sind fünf Tipps, die dir helfen, eine stärkere Verbindung zu deinem Match aufzubauen.",
+		"title2": "Wie man Warnsignale im Online-Dating erkennt",
+		"excerpt2": "Online-Dating ist aufregend, aber es ist wichtig, auf mögliche Warnsignale zu achten. Hier sind einige Hinweise, auf die du achten solltest.",
+		"title3": "Dos and Don'ts von Online-Dating-Profilen",
+		"excerpt3": "Ein überzeugendes Dating-Profil ist entscheidend, um die richtigen Leute anzuziehen. Erfahre die besten Praktiken und was zu vermeiden ist.",
+		"title4": "Erfolgsgeschichten: Wie unsere Nutzer die Liebe fanden",
+		"excerpt4": "Echte Geschichten von echten Menschen darüber, wie sie durch unsere Plattform Liebe und bedeutungsvolle Verbindungen fanden.",
+		"title5": "Liebe jenseits von Etiketten: Wie Adore moderne Beziehungen neu definiert",
+		"excerpt5": "Egal, ob du ein Tierfreund bist, zur LGBTQ+-Community gehörst oder einen Neuanfang wagst — hier ist ein Platz für dich.",
+		"title6": "Mehr als nur Matches: Wie Adore hilft, bedeutungsvolle Verbindungen aufzubauen",
+		"excerpt6": "Adore ist nicht nur Scrollen – es geht darum, jemanden zu finden, der wirklich zu dir passt."
+	},
+	"About": {
+		"heading": "Über uns",
+		"subheading": "Herzen verbinden, Beziehungen aufbauen",
+		"whoWeAreTitle": "Wer wir sind",
+		"whoWeAreText": "Wir sind ein leidenschaftliches Team, das an die Kraft der Liebe glaubt. Unsere Plattform verbindet Menschen basierend auf gemeinsamen Interessen, Werten und Kompatibilität. Wir möchten Online-Dating sicherer, spaßiger und bedeutungsvoller machen.",
+		"ourMissionTitle": "Unsere Mission",
+		"ourMissionText": "Unsere Mission ist es, eine Plattform bereitzustellen, auf der Menschen in einer sicheren und einladenden Umgebung Gleichgesinnte treffen können. Ob du Liebe, Freundschaft oder nur ein Gespräch suchst – wir helfen dir, den richtigen Match zu finden.",
+		"joinCommunityTitle": "Tritt unserer Community bei",
+		"joinCommunityText": "Tausende Menschen finden jeden Tag Verbindungen. Melde dich jetzt an und mache den ersten Schritt, um deinen perfekten Match zu treffen!",
+		"signupButton": "Jetzt anmelden"
+	},
+	"Work": {
+		"heading": "Wie es funktioniert",
+		"subtitle": "Entdecke, wie unsere Plattform dir hilft, bedeutungsvolle Verbindungen zu finden.",
+		"step1Title": "Schritt 1: Registrieren",
+		"step1SubTitle": "Konto erstellen",
+		"step1Text": "Beginne, indem du ein kostenloses Konto erstellst. Gib einfach deine E-Mail ein, wähle einen Benutzernamen und ein Passwort.",
+		"step1Button": "Loslegen",
+		"step2Title": "Schritt 2: Erstelle dein Profil",
+		"step2SubTitle": "Erzähl uns von dir",
+		"step2Text": "Fülle dein Profil mit einigen Basisinformationen aus. Teile deine Interessen, Hobbys und wonach du in einem Partner suchst.",
+		"step2Button": "Profil erstellen",
+		"step3Title": "Schritt 3: Durchsuchen und verbinden",
+		"step3SubTitle": "Profile entdecken",
+		"step3Text": "Stöbere durch Profile gleichgesinnter Personen. Nutze unsere Filter, um Menschen zu finden, die zu deinen Vorlieben passen.",
+		"step3Button": "Mit dem Durchsuchen beginnen",
+		"step4Title": "Schritt 4: Chatten und treffen",
+		"step4SubTitle": "Unterhaltung starten",
+		"step4Text": "Wenn du jemanden gefunden hast, der dich interessiert, sende eine Nachricht und beginne ein Gespräch. Lernt euch besser kennen.",
+		"step4Button": "Chat starten",
+		"step5Title": "Schritt 5: Treffen und Beziehungen aufbauen",
+		"step5SubTitle": "Den nächsten Schritt machen",
+		"step5Text": "Nachdem ihr miteinander gechattet und euch besser kennengelernt habt, macht den nächsten Schritt und trefft euch persönlich! Ob Kaffee oder ein gemeinsamer Ausflug – seht, wohin es führt.",
+		"step5Button": "Date planen",
+		"ctaTitle": "Bereit loszulegen?",
+		"ctaText": "Melde dich noch heute an und beginne deine Reise, bedeutungsvolle Verbindungen zu finden und Beziehungen aufzubauen.",
+		"ctaButton": "Jetzt anmelden"
+	},
+	"Premium": {
+		"heading": "Schalte das volle Erlebnis mit Adore Plus frei",
+		"subtitle": "Mehr Matches, mehr Funktionen, mehr Liebe — ab nur ₹",
+		"subtitle1": "/Tag",
+		"upgradeButton": "Jetzt upgraden",
+		"tryButton": "24 Stunden testen",
+		"Pricing": {
+			"title": "Wähle deinen Plan",
+			"plan24": {
+				"title": "Für 24 Stunden",
+				"price": "/Tag",
+				"features1": "Unbegrenzte Chats",
+				"features2": "Vollständige Profile sehen",
+				"features3": "Zugriff auf alle Abteilungen",
+				"button": "24‑Stunden‑Zugang starten"
+			},
+			"annualPlan": {
+				"title": "Jahresplan",
+				"price": "/Jahr",
+				"features1": "Alles im 24‑Stunden‑Plan",
+				"features2": "Priorisierte Suchplatzierung",
+				"features3": "Adore eWallet Boost",
+				"badge": "Bestes Angebot",
+				"button": "Auf Jahresplan upgraden"
+			},
+			"processing": "Wird verarbeitet...",
+			"error": "Zahlungsinitiierung fehlgeschlagen!"
+		},
+		"Features": {
+			"title": "Premium-Funktionen",
+			"title1": "Voller Profilzugriff",
+			"desc1": "Fotos & ausführliche Biografien ansehen",
+			"title2": "Sprachnachrichten",
+			"desc2": "Unbegrenzte Sprachnachrichten senden",
+			"title3": "Liebesinhalte",
+			"desc3": "Exklusive Inhalte von anderen ansehen",
+			"title4": "Chatten ohne Match",
+			"desc4": "Unterhaltungen frei beginnen",
+			"title5": "Abteilungsfilter",
+			"desc5": "Erweiterte Filteroptionen",
+			"title6": "eWallet‑Belohnungen",
+			"desc6": "Belohnungen verdienen und verschenken"
+		},
+		"payment_title": "Transparenter Zahlungsprozess",
+		"payment_desc": "Adore Plus verlängert sich nicht automatisch, es sei denn, Sie wählen dies.",
+		"payment_desc1": "Bezahlen Sie mit Adore eWallet oder Kredit-/Debitkarte",
+		"footer_prompt": "Bereit, Premium‑Funktionen freizuschalten?",
+		"footer_button": "Zum Upgraden anmelden"
+	},
+	"Privacy": {
+		"title": "Datenschutzrichtlinie",
+		"subtitle": "Der Schutz Ihrer personenbezogenen Daten ist uns wichtig.",
+		"intro_heading": "Einführung",
+		"intro_text": "Diese Datenschutzerklärung beschreibt, welche Informationen wir sammeln, wie wir sie verwenden und wie wir sie schützen. Wir verpflichten uns, Ihre Privatsphäre zu wahren und ein sicheres Nutzungserlebnis zu bieten.",
+		"collect_heading": "Informationen, die wir sammeln",
+		"collect_text": "Wir sammeln Informationen, die Sie bei der Anmeldung, bei der Nutzung unserer Dienste und bei Interaktionen mit anderen Nutzern bereitstellen. Dazu gehören:",
+		"collect_list1": "Personenbezogene Daten (Name, E-Mail, Alter, Standort usw.)",
+		"collect_list2": "Profilinformationen (Präferenzen, Interessen usw.)",
+		"collect_list3": "Kommunikationsdaten (Nachrichten, Interaktionen usw.)",
+		"collect_list4": "Geräte- und Nutzungsdaten (IP‑Adresse, Browsertyp, Standort usw.)",
+		"use_heading": "Wie wir Ihre Informationen verwenden",
+		"use_text": "Wir verwenden die gesammelten Informationen, um:",
+		"use_list1": "Unsere Dienste bereitzustellen, zu verbessern und zu personalisieren",
+		"use_list2": "Kommunikation zwischen Nutzern zu ermöglichen",
+		"use_list3": "Updates, Newsletter und Marketingmaterial (bei Einwilligung) zu senden",
+		"use_list4": "Die Sicherheit der Plattform und ihrer Nutzer zu gewährleisten",
+		"use_list5": "Rechtlichen Verpflichtungen nachzukommen",
+		"data_heading": "Datenschutz",
+		"data_text": "Wir nehmen Ihre Privatsphäre ernst und setzen geeignete technische und organisatorische Maßnahmen zum Schutz Ihrer Daten um. Keine Methode der Datenübertragung oder Speicherung ist jedoch 100% sicher. Wir bemühen uns nach besten kommerziell vertretbaren Mitteln, Ihre Daten zu schützen, können absolute Sicherheit aber nicht garantieren.",
+		"share_heading": "Weitergabe Ihrer Informationen",
+		"share_text": "Wir geben Ihre personenbezogenen Daten nur in folgenden Fällen weiter:",
+		"share_list1": "An Dienstleister, die uns beim Betrieb der Plattform unterstützen",
+		"share_list2": "Wenn gesetzlich erforderlich, z. B. zur Erfüllung rechtlicher Verfahren oder zum Schutz der Sicherheit von Nutzern",
+		"share_list3": "Mit Ihrer Einwilligung (z. B. wenn Sie Ihr Profil mit anderen teilen)",
+		"rights_heading": "Ihre Rechte",
+		"rights_text": "Sie haben das Recht:",
+		"rights_list1": "Zugriff auf die von uns gespeicherten personenbezogenen Daten zu erhalten",
+		"rights_list2": "Korrekturen oder Löschungen Ihrer Daten zu verlangen",
+		"rights_list3": "Ihre Einwilligung für bestimmte Datenverarbeitungen zu widerrufen",
+		"rights_list4": "Unter bestimmten Umständen der Datenverarbeitung zu widersprechen",
+		"cookies_heading": "Cookies",
+		"cookies_text": "Wir verwenden Cookies, um Ihr Erlebnis zu verbessern und unsere Plattform zu optimieren. Sie können Cookie-Einstellungen über Ihren Browser steuern. Weitere Informationen finden Sie in unserer Cookie-Richtlinie.",
+		"contact_heading": "Kontaktieren Sie uns",
+		"contact_text": "Wenn Sie Fragen oder Bedenken bezüglich dieser Datenschutzerklärung haben, kontaktieren Sie uns bitte unter:",
+		"contact_email": "E-Mail",
+		"updated": "Zuletzt aktualisiert: September 2025"
+	},
+	"Terms": {
+		"title": "Nutzungsbedingungen",
+		"lastUpdated": "Zuletzt aktualisiert: 25. September 2025",
+		"section1": {
+			"title": "1. Annahme der Bedingungen",
+			"content": "Durch das Erstellen eines Kontos oder die Nutzung unserer Plattform stimmen Sie zu, diese Nutzungsbedingungen und unsere Datenschutzerklärung einzuhalten. Wenn Sie nicht zustimmen, nutzen Sie bitte unsere Website oder Dienste nicht."
+		},
+		"section2": {
+			"title": "2. Teilnahmeberechtigung",
+			"content": "Sie müssen mindestens 18 Jahre alt sein, um unsere Dienste zu nutzen. Durch die Nutzung der Plattform versichern Sie, dass Sie diese Voraussetzung erfüllen."
+		},
+		"section3": {
+			"title": "3. Pflichten der Nutzer",
+			"points1": "Sie sind für die Richtigkeit der von Ihnen gemachten Angaben verantwortlich.",
+			"points2": "Geben Sie sich nicht als andere Person aus und erstellen Sie keine Fake-Accounts.",
+			"points3": "Respektieren Sie andere Nutzer und vermeiden Sie Belästigung, Missbrauch oder Hassrede.",
+			"points4": "Nutzen Sie die Plattform nur für rechtmäßige Zwecke."
+		},
+		"section4": {
+			"title": "4. Inhalteigentum",
+			"content": "Sie behalten das Eigentum an den Inhalten, die Sie veröffentlichen, gewähren uns jedoch eine weltweite, lizenzfreie, nicht-exklusive Erlaubnis, diese innerhalb unserer Plattform anzuzeigen und zu verbreiten."
+		},
+		"section5": {
+			"title": "5. Kündigung",
+			"content": "Wir behalten uns das Recht vor, Ihr Konto jederzeit ohne Vorankündigung zu sperren oder zu löschen, wenn Sie gegen diese Bedingungen verstoßen oder sich unangemessen verhalten."
+		},
+		"section6": {
+			"title": "6. Haftungsbeschränkung",
+			"content": "Unsere Plattform wird \"wie besehen\" ohne Gewährleistungen bereitgestellt. Wir haften nicht für Schäden, Streitigkeiten oder Verluste, die aus Ihrer Nutzung der Dienste oder Interaktionen mit anderen Nutzern entstehen."
+		},
+		"section7": {
+			"title": "7. Änderungen der Bedingungen",
+			"content": "Wir können diese Bedingungen von Zeit zu Zeit aktualisieren. Wir werden Nutzer über wesentliche Änderungen informieren; die fortgesetzte Nutzung der Plattform stellt die Zustimmung zu den neuen Bedingungen dar."
+		}
+	},
+	"Safety": {
+		"title": "Sicherheitsanleitung",
+		"subtitle": "Ihre Sicherheit hat Priorität.",
+		"section1": {
+			"title": "Bleiben Sie online sicher",
+			"points1": "Geben Sie niemals sensible persönliche Daten (Adresse, Finanzdaten, Passwörter) weiter.",
+			"points2": "Führen Sie Gespräche so lange wie möglich auf der Plattform, bis Sie sich sicher fühlen.",
+			"points3": "Seien Sie vorsichtig bei Personen, die um Geld oder ungewöhnliche Gefälligkeiten bitten."
+		},
+		"section2": {
+			"title": "Treffen in der realen Welt",
+			"points1": "Treffen Sie sich immer an einem öffentlichen, gut beleuchteten Ort.",
+			"points2": "Informieren Sie eine vertraute Person über Ihre Pläne.",
+			"points3": "Organisieren Sie Ihre eigene Heim- und Rückfahrt (verlassen Sie sich nicht auf die andere Person).",
+			"points4": "Vertraue deinem Instinkt – wenn etwas falsch erscheint, geh weg."
+		},
+		"section3": {
+			"title": "Melden & Blockieren",
+			"content": "Wenn Sie sich jemals unwohl oder unsicher fühlen, nutzen Sie bitte unsere In-App-Tools, um den Nutzer sofort zu melden oder zu blockieren. Unser Team wird dies prüfen und geeignete Maßnahmen ergreifen."
+		},
+		"section4": {
+			"title": "Denken Sie daran:",
+			"content": "Ihre Sicherheit steht an erster Stelle. Nehmen Sie sich Zeit, jemanden kennenzulernen, und fühlen Sie sich niemals gedrängt, etwas zu teilen oder zu tun, wozu Sie nicht bereit sind."
+		}
+	},
+	"sidebar": {
+		"home": "Startseite",
+		"match_center": "Match Center",
+		"messages": "Nachrichten",
+		"ewallet": "eWallet",
+		"favorites": "Favoriten",
+		"explore": "Entdecken",
+		"my_profile": "Mein Profil",
+		"settings": "Einstellungen",
+		"logout": "Abmelden"
+	},
+	"topbar": {
+		"greeting": "Hallo, {name}",
+		"ready_message": "Bereit, heute jemanden Besonderen zu treffen?",
+		"location": "{place}",
+		"search_placeholder": "Hier suchen",
+		"upgrade_button": "Jetzt upgraden",
+		"edit_button": "Profil bearbeiten",
+		"notifications": "Benachrichtigungen",
+		"see_all": "Alle ansehen",
+		"friend_request": "{name} hat Ihnen eine Freundschaftsanfrage gesendet.",
+		"confirm": "Bestätigen",
+		"delete": "Löschen",
+		"online": "Online"
+	},
+	"activity": {
+		"updateInterests": "Interessen aktualisieren",
+		"uploadPhotos": "Fotos hochladen",
+		"premiumPlans": "Premium-Pläne"
+	},
+	"stateCard": {
+		"matchRequests": "Match-Anfragen",
+		"unreadMessages": "Ungelesene Nachrichten",
+		"profileViews": "Profilansichten",
+		"ewallet": "eWallet",
+		"addCoins": "Coins hinzufügen",
+		"new": "Neu"
+	},
+	"suggestMatches": {
+		"suggestedMatches": "Vorgeschlagene Matches",
+		"letsMatch": "Los matchen",
+		"requestSent": "Anfrage gesendet",
+		"viewMore": "Mehr anzeigen",
+		"matchRequestSuccess": "Match-Anfrage gesendet!",
+		"matchRequestFail": "Senden der Match-Anfrage fehlgeschlagen"
+	},
+	"recent": {
+		"recentActivity": "Kürzliche Aktivitäten",
+		"noRecentActivity": "Keine kürzlichen Aktivitäten",
+		"connectionRequest": "Sie haben eine Verbindungsgesuch von {name} erhalten",
+		"messageReceived": "{name} hat Ihnen eine Nachricht gesendet",
+		"matched": "Sie haben ein Match mit {name}",
+		"fileReceived": "{name} hat Ihnen eine Datei geschickt",
+		"likedProfile": "{name} hat Ihr Profil geliked"
+	},
+	"footer": {
+		"terms": "Nutzungsbedingungen",
+		"privacy": "Datenschutzrichtlinie",
+		"support": "Support kontaktieren",
+		"copyright": "© 2030 Adore · A to Z Dating Ecosystem"
+	},
+	"allMatches": {
+		"matchCenter": "Match Center",
+		"allMatches": "Alle Matches",
+		"newMatches": "Neue Matches",
+		"likedYou": "Hat dich geliked",
+		"youLiked": "Du hast geliked",
+		"matchedLikes": "Gegenseitige Likes",
+		"premium": "Premium",
+		"matchedProfiles": "Abgeglichenere Profile",
+		"matchedRequested": "Match-Anfragen gesendet",
+		"matchedPending": "Match-Ausstehend",
+		"searchPlaceholder": "Name, Interessen oder Stadt suchen...",
+		"chat": "Chat",
+		"letsMatch": "Los matchen",
+		"requestSent": "Anfrage gesendet",
+		"confirm": "Bestätigen",
+		"delete": "Löschen",
+		"needHelp": "Brauchen Sie Hilfe?"
+	},
+	"Message": {
+		"messages": "Nachrichten",
+		"search": "Suchen",
+		"yourMatches": "Deine Matches",
+		"lastSeen": "Zuletzt gesehen",
+		"typeMessage": "Gib deine Nachricht ein...",
+		"selectChat": "Wähle einen Chat, um Nachrichten anzuzeigen",
+		"profile": "Profil",
+		"bio": "Bio",
+		"age": "Alter",
+		"gender": "Geschlecht",
+		"interests": "Interessen",
+		"noBio": "Keine Bio verfügbar",
+		"unknownLocation": "Unbekannter Ort",
+		"send": "Senden",
+		"camera": "Kamera",
+		"gallery": "Galerie",
+		"document": "Dokument",
+		"audio": "Audio"
+	},
+	"favoritesPage": {
+		"title": "Deine Favoriten",
+		"searchPlaceholder": "Favoriten nach Name oder Ort durchsuchen...",
+		"tabs": {
+			"all": "Alle Favoriten",
+			"online": "Jetzt online",
+			"new": "Kürzlich hinzugefügt",
+			"matchesLike": "Gegenseitige Likes",
+			"recently": "Kürzlich angesehen"
+		},
+		"chat": "Chat",
+		"requestSent": "Anfrage gesendet",
+		"letsMatch": "Los matchen",
+		"unlockPremiumFeatures": "Premium-Funktionen freischalten",
+		"premiumDescription": "Erhalte unbegrenzte Premium-Ansichten und exklusive Bundle-Einblicke mit der Adore Premium-Mitgliedschaft.",
+		"upgradeNow": "Jetzt upgraden"
+	},
+	"Explore": {
+		"exploreProfiles": "Profile entdecken",
+		"ageRange": "Altersbereich",
+		"department": "Abteilung",
+		"location": "Standort",
+		"intention": "Absicht",
+		"filter": "Filtern",
+		"reset": "Zurücksetzen",
+		"requestSent": "Anfrage gesendet",
+		"letsMatch": "Los matchen",
+		"noResults": "Keine Ergebnisse gefunden.",
+		"loadMoreMatches": "Mehr Matches laden",
+		"selectDepartment": "Abteilung auswählen",
+		"selectLocation": "Standort auswählen",
+		"selectIntention": "Absicht auswählen"
+	},
+	"Profile": {
+		"Aboutme": {
+			"loadingProfile": "Profil wird geladen...",
+			"uploadYourStory": "Lade deine Story hoch",
+			"preview": "Vorschau",
+			"previewNotAvailable": "Vorschau für diesen Dateityp nicht verfügbar",
+			"cancel": "Abbrechen",
+			"uploadStory": "Story hochladen",
+			"uploading": "Wird hochgeladen...",
+			"uploadSuccess": "Upload erfolgreich!",
+			"uploadFailed": "Upload fehlgeschlagen. Versuchen Sie es erneut.",
+			"pleaseSelectFile": "Bitte wählen Sie eine Datei aus.",
+			"dragAndDropTitle": "Bild oder Video per Drag & Drop hochladen",
+			"dragAndDropDescription": "Dein Video oder Foto bleibt privat, bis du dein Profil veröffentlichst.",
+			"selectFiles": "Dateien auswählen",
+			"username": "Benutzername",
+			"location": "Standort",
+			"editBio": "Bio bearbeiten",
+			"gallery": "Fotogalerie",
+			"dragAndDropTitles": "Bilder, Videos oder Audio per Drag & Drop hochladen",
+			"message": "Einige Fotos privat machen (nur für Matches sichtbar)",
+			"dragAndDropDescriptions": "Deine Videos und Fotos bleiben privat, bis du dein Profil öffentlich machst.",
+			"upload": "Hochladen",
+			"adoreContent": "Adore-Inhalte",
+	"sendReactionTitle": "Reaktion senden"
+		},
+		"Photo": {
+			"photosAndVideos": "Fotos & Videos",
+			"photos": "Fotos",
+			"videos": "Videos",
+	"seeAll": "Alle ansehen",
+	"showLess": "Weniger anzeigen"
+		}
+	},
+	"accountSecurity": {
+		"title": "Konto & Sicherheit",
+		"lastLogin": "Letzte Anmeldung: iPhone 14 • New York • vor 2 Stunden",
+		"logout": "Von allen Geräten abmelden"
+	},
+	"privacyVisibility": {
+		"header": "Datenschutz & Sichtbarkeit",
+		"whoCanSeeMe": "Wer kann mich sehen",
+		"whoCanSeeMeOptions": {
+			"everyone": "Jeder",
+			"matches": "Matches",
+			"onlyMe": "Nur ich"
+		},
+		"showOnlineStatus": "Online‑Status anzeigen",
+		"blockedUsers": "Blockierte Nutzer"
+	},
+	"planCard": {
+		"header": "Upgrade & Abrechnung",
+		"currentPlan": "Aktueller Plan",
+		"goldPlan": "Gold",
+		"renewsOn": "Erneuert am 15. März 2024",
+		"upgradePlan": "Plan upgraden",
+		"paymentMethod": "•••• 4567",
+		"update": "Aktualisieren",
+		"transactionHistory": "Transaktionsverlauf anzeigen"
+	},
+	"User": {
+	"aboutMe": "Über mich",
+	"matchButton": "Los matchen",
+	"requestSent": "Anfrage gesendet",
+	"messageButton": "Nachricht",
+	"reportProfile": "Profil melden",
+	"reasonForReporting": "Grund für die Meldung",
+	"reasonOptions": {
+		"fakeProfile": "Fake‑Profil",
+		"inappropriatePhotos": "Unangemessene Fotos",
+		"harassmentOrAbuse": "Belästigung oder Missbrauch",
+		"scammerFraud": "Betrug/Abzocke",
+		"offensiveLanguage": "Beleidigende Sprache oder Verhalten",
+		"misleadingInformation": "Irreführende Informationen",
+		"other": "Andere"
+	},
+	"additionalDetails": "Zusätzliche Details",
+	"blockUser": "Diesen Nutzer ebenfalls blockieren",
+	"cancelButton": "Abbrechen",
+	"submitReportButton": "Meldung absenden",
+	"submittingReport": "Wird gesendet...",
+	"profileReportedMessage": "Hilf uns, die Community sicher zu halten, indem du verdächtiges oder unangemessenes Verhalten meldest."
+}
+}
+

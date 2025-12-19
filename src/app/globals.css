@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light mode default variables */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary: #6D53F4;
+  --font-sans: 'Montserrat', 'Arial', sans-serif;
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Tailwind inline theme tokens */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary); /* ✅ Use in Tailwind via theme */
+  --font-sans: var(--font-sans);   /* ✅ Use in Tailwind via theme */
+  --font-mono: var(--font-mono);
+}
+
+/* Dark mode overrides */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    --primary: #8A73F8; /* Optional: slightly lighter primary in dark */
+  }
+}
+
+/* Base body styles */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans); 
+  height: 100%;
+  margin: 0;
+  overflow-x: hidden; /* Hide horizontal scroll */
+  overflow-y: auto;   /* Allow vertical scroll */
+}
